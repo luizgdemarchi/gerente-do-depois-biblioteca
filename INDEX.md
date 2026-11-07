@@ -1,5 +1,9 @@
 # Biblioteca do Gerente do Depois
 
+## Automação de Mensageria
+
+- [Implementar Gateway Open Source de WhatsApp no próprio servidor](ideias/automacao-de-mensageria/implementar-gateway-open-source-de-whatsapp-no-proprio-servidor.md) · prioridade alta
+
 ## Computação/Edge AI
 
 - [Executar IA de 26 bilhões de parâmetros em apenas 2 GB de RAM com TurboFieldfare](ideias/computacao-edge-ai/executar-ia-de-26-bilhoes-de-parametros-em-apenas-2-gb-de-ram-com-turbofieldfare.md) · prioridade alta · [GitHub](https://github.com/rtjelum/TurboFieldfare_runner)
