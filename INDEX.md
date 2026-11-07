@@ -4,9 +4,17 @@
 
 - [Implementar Gateway Open Source de WhatsApp no próprio servidor](ideias/automacao-de-mensageria/implementar-gateway-open-source-de-whatsapp-no-proprio-servidor.md) · prioridade alta
 
+## Carreira e Produtividade
+
+- [Usar AI Job Search para otimizar candidaturas](ideias/carreira-e-produtividade/usar-ai-job-search-para-otimizar-candidaturas.md) · prioridade media · [GitHub](https://github.com/ai-job-search-dev/ai-job-search)
+
 ## Computação/Edge AI
 
 - [Executar IA de 26 bilhões de parâmetros em apenas 2 GB de RAM com TurboFieldfare](ideias/computacao-edge-ai/executar-ia-de-26-bilhoes-de-parametros-em-apenas-2-gb-de-ram-com-turbofieldfare.md) · prioridade alta · [GitHub](https://github.com/rtjelum/TurboFieldfare_runner)
+
+## Desenvolvimento de Agentes de IA
+
+- [Utilizar o Code Mode para otimizar chamadas de ferramentas em agentes de IA](ideias/desenvolvimento-de-agentes-de-ia/utilizar-o-code-mode-para-otimizar-chamadas-de-ferramentas-em-agentes-de-ia.md) · prioridade alta · [GitHub](https://github.com/universal-tool-calling-protocol/code-mode)
 
 ## Desenvolvimento de Software
 
@@ -79,6 +87,10 @@
 ## Privacidade de Dados
 
 - [Implementação Local First com Controle Total de Dados](ideias/privacidade-de-dados/implementacao-local-first-com-controle-total-de-dados.md) · prioridade alta · [GitHub](https://github.com/milind-soni/OpenMausBot)
+
+## Produtividade com IA
+
+- [Revisão dupla de documentos gerados por IA](ideias/produtividade-com-ia/revisao-dupla-de-documentos-gerados-por-ia.md) · prioridade media
 
 ## Segurança e Controle de IA
 
