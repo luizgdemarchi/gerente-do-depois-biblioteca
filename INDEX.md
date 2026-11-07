@@ -4,6 +4,10 @@
 
 - [Executar IA de 26 bilhões de parâmetros em apenas 2 GB de RAM com TurboFieldfare](ideias/computacao-edge-ai/executar-ia-de-26-bilhoes-de-parametros-em-apenas-2-gb-de-ram-com-turbofieldfare.md) · prioridade alta · [GitHub](https://github.com/rtjelum/TurboFieldfare_runner)
 
+## Desenvolvimento de Software
+
+- [Sistema 'Segundo Cérebro' com transporte zero client-side](ideias/desenvolvimento-de-software/sistema-segundo-cerebro-com-transporte-zero-client-side.md) · prioridade alta
+
 ## Desenvolvimento de Software com IA
 
 - [Construção de aplicativos inteiros por IA com ChatDev](ideias/desenvolvimento-de-software-com-ia/construcao-de-aplicativos-inteiros-por-ia-com-chatdev.md) · prioridade alta · [GitHub](https://github.com/aliraza6095/OpenBMB-ChatDev)
@@ -19,6 +23,10 @@
 ## Engenharia Reversa/Automação
 
 - [Utilizar Has Reverse Engineer SAS para documentar sistemas SaaS](ideias/engenharia-reversa-automacao/utilizar-has-reverse-engineer-sas-para-documentar-sistemas-saas.md) · prioridade alta · [skill](skills/utilizar-has-reverse-engineer-sas-para-documentar-siste/SKILL.md)
+
+## Integração de Sistemas
+
+- [Integração com Mais de 500 Apps via Composio](ideias/integracao-de-sistemas/integracao-com-mais-de-500-apps-via-composio.md) · prioridade media · [GitHub](https://github.com/milind-soni/OpenMausBot)
 
 ## Inteligência Artificial / Otimização de Hardware
 
@@ -59,6 +67,18 @@
 ## Marketing/Vídeo IA
 
 - [Gerar vídeos prontos com apresentadores virtuais usando Claude](ideias/marketing-video-ia/gerar-videos-prontos-com-apresentadores-virtuais-usando-claude.md) · prioridade media
+
+## Organização e Produtividade
+
+- [Time de Robôs de IA com Canais Separados para Contexto](ideias/organizacao-e-produtividade/time-de-robos-de-ia-com-canais-separados-para-contexto.md) · prioridade media · [GitHub](https://github.com/milind-soni/OpenMausBot)
+
+## Privacidade de Dados
+
+- [Implementação Local First com Controle Total de Dados](ideias/privacidade-de-dados/implementacao-local-first-com-controle-total-de-dados.md) · prioridade alta · [GitHub](https://github.com/milind-soni/OpenMausBot)
+
+## Segurança e Controle de IA
+
+- [Robôs de IA com Aprovação Humana Antes de Agir](ideias/seguranca-e-controle-de-ia/robos-de-ia-com-aprovacao-humana-antes-de-agir.md) · prioridade alta · [GitHub](https://github.com/milind-soni/OpenMausBot)
 
 ## SEO e Conteúdo
 
