@@ -4,9 +4,17 @@
 
 - [Executar IA de 26 bilhões de parâmetros em apenas 2 GB de RAM com TurboFieldfare](ideias/computacao-edge-ai/executar-ia-de-26-bilhoes-de-parametros-em-apenas-2-gb-de-ram-com-turbofieldfare.md) · prioridade alta · [GitHub](https://github.com/rtjelum/TurboFieldfare_runner)
 
+## Desenvolvimento de Software com IA
+
+- [Construção de aplicativos inteiros por IA com ChatDev](ideias/desenvolvimento-de-software-com-ia/construcao-de-aplicativos-inteiros-por-ia-com-chatdev.md) · prioridade alta · [GitHub](https://github.com/aliraza6095/OpenBMB-ChatDev)
+
 ## Desenvolvimento Web/IA
 
 - [Criar portal de notícias autoatualizável com AIHOT](ideias/desenvolvimento-web-ia/criar-portal-de-noticias-autoatualizavel-com-aihot.md) · prioridade media
+
+## Engenharia Reversa/Automação
+
+- [Utilizar Has Reverse Engineer SAS para documentar sistemas SaaS](ideias/engenharia-reversa-automacao/utilizar-has-reverse-engineer-sas-para-documentar-sistemas-saas.md) · prioridade alta · [skill](skills/utilizar-has-reverse-engineer-sas-para-documentar-siste/SKILL.md)
 
 ## Inteligência Artificial / Otimização de Hardware
 
