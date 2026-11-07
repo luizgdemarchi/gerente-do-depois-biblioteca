@@ -12,9 +12,21 @@
 
 - [Executar IA de 26 bilhões em apenas 2 GB de RAM com TurboFieldfare](ideias/inteligencia-artificial-otimizacao-de-hardware/executar-ia-de-26-bilhoes-em-apenas-2-gb-de-ram-com-turbofieldfare.md) · prioridade alta · [GitHub](https://github.com/rtjelum/TurboFieldfare_runner)
 
+## Inteligência Competitiva
+
+- [Análise e replicação de anúncios vencedores de concorrentes](ideias/inteligencia-competitiva/analise-e-replicacao-de-anuncios-vencedores-de-concorrentes.md) · prioridade media
+
+## Marketing com IA
+
+- [Montar um agente de anúncios com IA para otimização de gastos](ideias/marketing-com-ia/montar-um-agente-de-anuncios-com-ia-para-otimizacao-de-gastos.md) · prioridade media
+
 ## Marketing de E-mail
 
 - [Linhas de assunto de uma palavra geram melhores taxas de abertura](ideias/marketing-de-e-mail/linhas-de-assunto-de-uma-palavra-geram-melhores-taxas-de-abertura.md) · prioridade media
+
+## Marketing de Influência
+
+- [Sistema automático para recrutamento de criadores de conteúdo via IA](ideias/marketing-de-influencia/sistema-automatico-para-recrutamento-de-criadores-de-conteudo-via-ia.md) · prioridade media
 
 ## Marketing Digital / IA Generativa
 
@@ -35,6 +47,10 @@
 ## Marketing/Vídeo IA
 
 - [Gerar vídeos prontos com apresentadores virtuais usando Claude](ideias/marketing-video-ia/gerar-videos-prontos-com-apresentadores-virtuais-usando-claude.md) · prioridade media
+
+## SEO e Conteúdo
+
+- [SEO programático automatizado a partir de planilhas](ideias/seo-e-conteudo/seo-programatico-automatizado-a-partir-de-planilhas.md) · prioridade media
 
 ## Vendas/Prospecção
 
