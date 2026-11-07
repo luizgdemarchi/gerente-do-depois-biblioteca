@@ -4,6 +4,10 @@
 
 - [Implementar Gateway Open Source de WhatsApp no próprio servidor](ideias/automacao-de-mensageria/implementar-gateway-open-source-de-whatsapp-no-proprio-servidor.md) · prioridade alta
 
+## Busca e Curadoria de Mídia
+
+- [Usar API do Openverse para busca massiva de áudios abertos via agente de IA](ideias/busca-e-curadoria-de-midia/usar-api-do-openverse-para-busca-massiva-de-audios-abertos-via-agente-de-ia.md) · prioridade media
+
 ## Carreira e Produtividade
 
 - [Usar AI Job Search para otimizar candidaturas](ideias/carreira-e-produtividade/usar-ai-job-search-para-otimizar-candidaturas.md) · prioridade media · [GitHub](https://github.com/ai-job-search-dev/ai-job-search)
@@ -32,6 +36,10 @@
 
 - [Criar portal de notícias autoatualizável com AIHOT](ideias/desenvolvimento-web-ia/criar-portal-de-noticias-autoatualizavel-com-aihot.md) · prioridade media
 
+## Edição de Vídeo Automatizada
+
+- [Automatizar a inserção de efeitos sonoros no frame exato usando Skill Sound Effects](ideias/edicao-de-video-automatizada/automatizar-a-insercao-de-efeitos-sonoros-no-frame-exato-usando-skill-sound-effe.md) · prioridade alta
+
 ## Engenharia Reversa/Automação
 
 - [Utilizar Has Reverse Engineer SAS para documentar sistemas SaaS](ideias/engenharia-reversa-automacao/utilizar-has-reverse-engineer-sas-para-documentar-sistemas-saas.md) · prioridade alta · [skill](skills/utilizar-has-reverse-engineer-sas-para-documentar-siste/SKILL.md)
@@ -40,9 +48,17 @@
 
 - [Integração com Mais de 500 Apps via Composio](ideias/integracao-de-sistemas/integracao-com-mais-de-500-apps-via-composio.md) · prioridade media · [GitHub](https://github.com/milind-soni/OpenMausBot)
 
+## Inteligência Artificial
+
+- [Utilizar o modelo de voz Persona Plex 7B para conversas em tempo real](ideias/inteligencia-artificial/utilizar-o-modelo-de-voz-persona-plex-7b-para-conversas-em-tempo-real.md) · prioridade alta
+
 ## Inteligência Artificial / Otimização de Hardware
 
 - [Executar IA de 26 bilhões em apenas 2 GB de RAM com TurboFieldfare](ideias/inteligencia-artificial-otimizacao-de-hardware/executar-ia-de-26-bilhoes-em-apenas-2-gb-de-ram-com-turbofieldfare.md) · prioridade alta · [GitHub](https://github.com/rtjelum/TurboFieldfare_runner)
+
+## Inteligência Artificial Conversacional
+
+- [PersonaPlex: Controle de Voz e Papel para Modelos de Fala Conversacional Full Duplex](ideias/inteligencia-artificial-conversacional/personaplex-controle-de-voz-e-papel-para-modelos-de-fala-conversacional-full-dup.md) · prioridade alta · [GitHub](https://github.com/NVIDIA/personaplex)
 
 ## Inteligência Competitiva
 
@@ -91,6 +107,10 @@
 ## Produtividade com IA
 
 - [Revisão dupla de documentos gerados por IA](ideias/produtividade-com-ia/revisao-dupla-de-documentos-gerados-por-ia.md) · prioridade media
+
+## Pós-produção de Áudio
+
+- [Usar Earshot para criar efeitos sonoros do zero em código](ideias/pos-producao-de-audio/usar-earshot-para-criar-efeitos-sonoros-do-zero-em-codigo.md) · prioridade media
 
 ## Segurança e Controle de IA
 
