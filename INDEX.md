@@ -4,6 +4,10 @@
 
 - [Implementar Gateway Open Source de WhatsApp no próprio servidor](ideias/automacao-de-mensageria/implementar-gateway-open-source-de-whatsapp-no-proprio-servidor.md) · prioridade alta
 
+## Automação Empresarial com IA
+
+- [Criar uma organização de agentes de IA para montar uma empresa de software](ideias/automacao-empresarial-com-ia/criar-uma-organizacao-de-agentes-de-ia-para-montar-uma-empresa-de-software.md) · prioridade alta
+
 ## Busca e Curadoria de Mídia
 
 - [Usar API do Openverse para busca massiva de áudios abertos via agente de IA](ideias/busca-e-curadoria-de-midia/usar-api-do-openverse-para-busca-massiva-de-audios-abertos-via-agente-de-ia.md) · prioridade media
@@ -27,6 +31,10 @@
 ## Desenvolvimento de Software com IA
 
 - [Construção de aplicativos inteiros por IA com ChatDev](ideias/desenvolvimento-de-software-com-ia/construcao-de-aplicativos-inteiros-por-ia-com-chatdev.md) · prioridade alta · [GitHub](https://github.com/aliraza6095/OpenBMB-ChatDev)
+
+## Desenvolvimento Full Stack / DevOps
+
+- [Kit de Habilidades de IA para Otimização e Qualidade de Projetos Vercel/React](ideias/desenvolvimento-full-stack-devops/kit-de-habilidades-de-ia-para-otimizacao-e-qualidade-de-projetos-vercel-react.md) · prioridade alta · [skill](skills/kit-de-habilidades-de-ia-para-otimizacao-e-qualidade-de/SKILL.md) · [GitHub](https://github.com/vercel-labs/agent-skills)
 
 ## Desenvolvimento Web 3D
 
