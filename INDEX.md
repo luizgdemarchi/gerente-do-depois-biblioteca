@@ -44,6 +44,10 @@
 
 - [Criar portal de notícias autoatualizável com AIHOT](ideias/desenvolvimento-web-ia/criar-portal-de-noticias-autoatualizavel-com-aihot.md) · prioridade media
 
+## DevOps/Documentação
+
+- [Gerar diagramas técnicos a partir de descrição em texto usando Archify](ideias/devops-documentacao/gerar-diagramas-tecnicos-a-partir-de-descricao-em-texto-usando-archify.md) · prioridade alta · [skill](skills/gerar-diagramas-tecnicos-a-partir-de-descricao-em-texto/SKILL.md) · [GitHub](https://github.com/tt-a1i/archify)
+
 ## Edição de Vídeo Automatizada
 
 - [Automatizar a inserção de efeitos sonoros no frame exato usando Skill Sound Effects](ideias/edicao-de-video-automatizada/automatizar-a-insercao-de-efeitos-sonoros-no-frame-exato-usando-skill-sound-effe.md) · prioridade alta
