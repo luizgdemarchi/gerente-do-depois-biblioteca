@@ -1,5 +1,13 @@
 # Biblioteca do Gerente do Depois
 
+## Arquitetura de IA
+
+- [Utilizar a IA para decompor tarefas de desenvolvimento em especialistas](ideias/arquitetura-de-ia/utilizar-a-ia-para-decompor-tarefas-de-desenvolvimento-em-especialistas.md) · prioridade alta
+
+## Automação de Desenvolvimento
+
+- [Transformar um assistente de IA em uma equipe de desenvolvimento especializada](ideias/automacao-de-desenvolvimento/transformar-um-assistente-de-ia-em-uma-equipe-de-desenvolvimento-especializada.md) · prioridade alta
+
 ## Automação de Mensageria
 
 - [Implementar Gateway Open Source de WhatsApp no próprio servidor](ideias/automacao-de-mensageria/implementar-gateway-open-source-de-whatsapp-no-proprio-servidor.md) · prioridade alta
@@ -48,13 +56,25 @@
 
 - [Gerar diagramas técnicos a partir de descrição em texto usando Archify](ideias/devops-documentacao/gerar-diagramas-tecnicos-a-partir-de-descricao-em-texto-usando-archify.md) · prioridade alta · [skill](skills/gerar-diagramas-tecnicos-a-partir-de-descricao-em-texto/SKILL.md) · [GitHub](https://github.com/tt-a1i/archify)
 
+## DevOps/Virtualização
+
+- [Usar Kiri como alternativa leve ao Docker Desktop](ideias/devops-virtualizacao/usar-kiri-como-alternativa-leve-ao-docker-desktop.md) · prioridade alta · [GitHub](https://github.com/libracoder/kiri)
+
 ## Edição de Vídeo Automatizada
 
 - [Automatizar a inserção de efeitos sonoros no frame exato usando Skill Sound Effects](ideias/edicao-de-video-automatizada/automatizar-a-insercao-de-efeitos-sonoros-no-frame-exato-usando-skill-sound-effe.md) · prioridade alta
 
+## Educação em IA
+
+- [Aprender sobre o projeto vencedor do hackathon da Anthropic](ideias/educacao-em-ia/aprender-sobre-o-projeto-vencedor-do-hackathon-da-anthropic.md) · prioridade media
+
 ## Engenharia Reversa/Automação
 
 - [Utilizar Has Reverse Engineer SAS para documentar sistemas SaaS](ideias/engenharia-reversa-automacao/utilizar-has-reverse-engineer-sas-para-documentar-sistemas-saas.md) · prioridade alta · [skill](skills/utilizar-has-reverse-engineer-sas-para-documentar-siste/SKILL.md)
+
+## Ferramentas de IA
+
+- [Utilizar um repositório de IA com mais de 250 mil estrelas para Cloud Code](ideias/ferramentas-de-ia/utilizar-um-repositorio-de-ia-com-mais-de-250-mil-estrelas-para-cloud-code.md) · prioridade alta
 
 ## Integração de Sistemas
 
