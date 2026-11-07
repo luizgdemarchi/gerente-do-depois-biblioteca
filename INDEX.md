@@ -8,6 +8,10 @@
 
 - [Construção de aplicativos inteiros por IA com ChatDev](ideias/desenvolvimento-de-software-com-ia/construcao-de-aplicativos-inteiros-por-ia-com-chatdev.md) · prioridade alta · [GitHub](https://github.com/aliraza6095/OpenBMB-ChatDev)
 
+## Desenvolvimento Web 3D
+
+- [Gerar modelos 3D em código a partir de fotos de referência](ideias/desenvolvimento-web-3d/gerar-modelos-3d-em-codigo-a-partir-de-fotos-de-referencia.md) · prioridade alta
+
 ## Desenvolvimento Web/IA
 
 - [Criar portal de notícias autoatualizável com AIHOT](ideias/desenvolvimento-web-ia/criar-portal-de-noticias-autoatualizavel-com-aihot.md) · prioridade media
