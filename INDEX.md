@@ -12,6 +12,10 @@
 
 - [Transformar um assistente de IA em uma equipe de desenvolvimento especializada](ideias/automacao-de-desenvolvimento/transformar-um-assistente-de-ia-em-uma-equipe-de-desenvolvimento-especializada.md) · prioridade alta
 
+## Automação de Desenvolvimento de Software
+
+- [Ferramenta de IA de Código Aberto para Codificação Autônoma 24/7](ideias/automacao-de-desenvolvimento-de-software/ferramenta-de-ia-de-codigo-aberto-para-codificacao-autonoma-24-7.md) · prioridade media
+
 ## Automação de Mensageria
 
 - [Implementar Gateway Open Source de WhatsApp no próprio servidor](ideias/automacao-de-mensageria/implementar-gateway-open-source-de-whatsapp-no-proprio-servidor.md) · prioridade alta
@@ -44,6 +48,7 @@
 
 - [Sistema 'Segundo Cérebro' com transporte zero client-side](ideias/desenvolvimento-de-software/sistema-segundo-cerebro-com-transporte-zero-client-side.md) · prioridade alta
 - [Utilizar TDD para testar funções de negócio com Jest e asyne](ideias/desenvolvimento-de-software/utilizar-tdd-para-testar-funcoes-de-negocio-com-jest-e-asyne.md) · prioridade media · [skill](skills/utilizar-tdd-para-testar-funcoes-de-negocio-com-jest-e/SKILL.md)
+- [Manter sessões de codificação de IA rodando 24/7 em Macs](ideias/desenvolvimento-de-software/manter-sessoes-de-codificacao-de-ia-rodando-24-7-em-macs.md) · prioridade alta
 
 ## Desenvolvimento de Software com IA
 
