@@ -35,6 +35,7 @@
 ## Desenvolvimento de Software
 
 - [Sistema 'Segundo Cérebro' com transporte zero client-side](ideias/desenvolvimento-de-software/sistema-segundo-cerebro-com-transporte-zero-client-side.md) · prioridade alta
+- [Utilizar TDD para testar funções de negócio com Jest e asyne](ideias/desenvolvimento-de-software/utilizar-tdd-para-testar-funcoes-de-negocio-com-jest-e-asyne.md) · prioridade media · [skill](skills/utilizar-tdd-para-testar-funcoes-de-negocio-com-jest-e/SKILL.md)
 
 ## Desenvolvimento de Software com IA
 
