@@ -161,6 +161,7 @@
 ## Processamento de Dados/IA
 
 - [Determinação de tipos de conteúdo de arquivos usando IA com Magika](ideias/processamento-de-dados-ia/determinacao-de-tipos-de-conteudo-de-arquivos-usando-ia-com-magika.md) · prioridade media
+- [Utilizar TurboVec para compressão extrema de memória em vetores de IA](ideias/processamento-de-dados-ia/utilizar-turbovec-para-compressao-extrema-de-memoria-em-vetores-de-ia.md) · prioridade alta · [GitHub](https://github.com/RyanCodrai/turbovec)
 
 ## Produtividade com IA
 
