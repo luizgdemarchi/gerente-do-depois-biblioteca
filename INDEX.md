@@ -4,6 +4,10 @@
 
 - [Utilizar a IA para decompor tarefas de desenvolvimento em especialistas](ideias/arquitetura-de-ia/utilizar-a-ia-para-decompor-tarefas-de-desenvolvimento-em-especialistas.md) · prioridade alta
 
+## Arquitetura de Software
+
+- [Gerar diagramas de arquitetura a partir de texto com IA](ideias/arquitetura-de-software/gerar-diagramas-de-arquitetura-a-partir-de-texto-com-ia.md) · prioridade alta · [skill](skills/gerar-diagramas-de-arquitetura-a-partir-de-texto-com-ia/SKILL.md) · [GitHub](https://github.com/caru-ini/stack-diagram)
+
 ## Automação de Desenvolvimento
 
 - [Transformar um assistente de IA em uma equipe de desenvolvimento especializada](ideias/automacao-de-desenvolvimento/transformar-um-assistente-de-ia-em-uma-equipe-de-desenvolvimento-especializada.md) · prioridade alta
@@ -28,6 +32,10 @@
 
 - [Executar IA de 26 bilhões de parâmetros em apenas 2 GB de RAM com TurboFieldfare](ideias/computacao-edge-ai/executar-ia-de-26-bilhoes-de-parametros-em-apenas-2-gb-de-ram-com-turbofieldfare.md) · prioridade alta · [GitHub](https://github.com/rtjelum/TurboFieldfare_runner)
 
+## Comunicação Técnica
+
+- [Utilizar Stack Diagram para apresentar sistemas a clientes](ideias/comunicacao-tecnica/utilizar-stack-diagram-para-apresentar-sistemas-a-clientes.md) · prioridade alta
+
 ## Desenvolvimento de Agentes de IA
 
 - [Utilizar o Code Mode para otimizar chamadas de ferramentas em agentes de IA](ideias/desenvolvimento-de-agentes-de-ia/utilizar-o-code-mode-para-otimizar-chamadas-de-ferramentas-em-agentes-de-ia.md) · prioridade alta · [GitHub](https://github.com/universal-tool-calling-protocol/code-mode)
@@ -40,6 +48,10 @@
 ## Desenvolvimento de Software com IA
 
 - [Construção de aplicativos inteiros por IA com ChatDev](ideias/desenvolvimento-de-software-com-ia/construcao-de-aplicativos-inteiros-por-ia-com-chatdev.md) · prioridade alta · [GitHub](https://github.com/aliraza6095/OpenBMB-ChatDev)
+
+## Desenvolvimento Full Stack
+
+- [Implementar um diagrama de stack usando tecnologias modernas](ideias/desenvolvimento-full-stack/implementar-um-diagrama-de-stack-usando-tecnologias-modernas.md) · prioridade media
 
 ## Desenvolvimento Full Stack / DevOps
 
