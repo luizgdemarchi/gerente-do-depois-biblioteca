@@ -137,6 +137,10 @@
 
 - [Implementação Local First com Controle Total de Dados](ideias/privacidade-de-dados/implementacao-local-first-com-controle-total-de-dados.md) · prioridade alta · [GitHub](https://github.com/milind-soni/OpenMausBot)
 
+## Processamento de Dados/IA
+
+- [Determinação de tipos de conteúdo de arquivos usando IA com Magika](ideias/processamento-de-dados-ia/determinacao-de-tipos-de-conteudo-de-arquivos-usando-ia-com-magika.md) · prioridade media
+
 ## Produtividade com IA
 
 - [Revisão dupla de documentos gerados por IA](ideias/produtividade-com-ia/revisao-dupla-de-documentos-gerados-por-ia.md) · prioridade media
@@ -148,6 +152,10 @@
 ## Segurança e Controle de IA
 
 - [Robôs de IA com Aprovação Humana Antes de Agir](ideias/seguranca-e-controle-de-ia/robos-de-ia-com-aprovacao-humana-antes-de-agir.md) · prioridade alta · [GitHub](https://github.com/milind-soni/OpenMausBot)
+
+## Segurança/Processamento de Documentos
+
+- [Validação de Tipo de Arquivo por Conteúdo com Magika](ideias/seguranca-processamento-de-documentos/validacao-de-tipo-de-arquivo-por-conteudo-com-magika.md) · prioridade alta · [GitHub](https://github.com/google/magika)
 
 ## SEO e Conteúdo
 
