@@ -1,8 +1,16 @@
 # Biblioteca do Gerente do Depois
 
+## Agentes de IA Auto-hospedados
+
+- [Implementar Nanobot para um agente de IA pessoal auto-hospedado e completo](ideias/agentes-de-ia-auto-hospedados/implementar-nanobot-para-um-agente-de-ia-pessoal-auto-hospedado-e-completo.md) · prioridade alta · [GitHub](https://github.com/HKUDS/nanobot)
+
 ## Arquitetura de IA
 
 - [Utilizar a IA para decompor tarefas de desenvolvimento em especialistas](ideias/arquitetura-de-ia/utilizar-a-ia-para-decompor-tarefas-de-desenvolvimento-em-especialistas.md) · prioridade alta
+
+## Arquitetura de Redes Neurais
+
+- [Adaptação de arquitetura Causal Encoder-Decoder](ideias/arquitetura-de-redes-neurais/adaptacao-de-arquitetura-causal-encoder-decoder.md) · prioridade media
 
 ## Arquitetura de Software
 
@@ -24,6 +32,10 @@
 
 - [Criar uma organização de agentes de IA para montar uma empresa de software](ideias/automacao-empresarial-com-ia/criar-uma-organizacao-de-agentes-de-ia-para-montar-uma-empresa-de-software.md) · prioridade alta
 
+## Automação/DevOps
+
+- [Gawkbot: Alternativa open-source para automatização sem custos de assinatura](ideias/automacao-devops/gawkbot-alternativa-open-source-para-automatizacao-sem-custos-de-assinatura.md) · prioridade alta · [GitHub](https://github.com/najmuzzaman-mohammad/gawkbot)
+
 ## Busca e Curadoria de Mídia
 
 - [Usar API do Openverse para busca massiva de áudios abertos via agente de IA](ideias/busca-e-curadoria-de-midia/usar-api-do-openverse-para-busca-massiva-de-audios-abertos-via-agente-de-ia.md) · prioridade media
@@ -44,6 +56,10 @@
 
 - [Utilizar o Code Mode para otimizar chamadas de ferramentas em agentes de IA](ideias/desenvolvimento-de-agentes-de-ia/utilizar-o-code-mode-para-otimizar-chamadas-de-ferramentas-em-agentes-de-ia.md) · prioridade alta · [GitHub](https://github.com/universal-tool-calling-protocol/code-mode)
 
+## Desenvolvimento de IA
+
+- [Framework de agente pessoal de IA auto-hospedado](ideias/desenvolvimento-de-ia/framework-de-agente-pessoal-de-ia-auto-hospedado.md) · prioridade alta
+
 ## Desenvolvimento de Software
 
 - [Sistema 'Segundo Cérebro' com transporte zero client-side](ideias/desenvolvimento-de-software/sistema-segundo-cerebro-com-transporte-zero-client-side.md) · prioridade alta
@@ -53,6 +69,10 @@
 ## Desenvolvimento de Software com IA
 
 - [Construção de aplicativos inteiros por IA com ChatDev](ideias/desenvolvimento-de-software-com-ia/construcao-de-aplicativos-inteiros-por-ia-com-chatdev.md) · prioridade alta · [GitHub](https://github.com/aliraza6095/OpenBMB-ChatDev)
+
+## Desenvolvimento de Software/Gaming
+
+- [Rodar jogos de console nativamente no Windows sem emulador via recompilação estática](ideias/desenvolvimento-de-software-gaming/rodar-jogos-de-console-nativamente-no-windows-sem-emulador-via-recompilacao-esta.md) · prioridade alta · [GitHub](https://github.com/NotRexed/Hookshot)
 
 ## Desenvolvimento Full Stack
 
@@ -98,6 +118,14 @@
 
 - [Utilizar as 11 skills do Claude para operações automatizadas de trading](ideias/financas-trading-com-ia/utilizar-as-11-skills-do-claude-para-operacoes-automatizadas-de-trading.md) · prioridade alta · [skill](skills/utilizar-as-11-skills-do-claude-para-operacoes-automati/SKILL.md) · [GitHub](https://github.com/Jakeschincariol/trader-skill)
 
+## Geração de Imagem por IA
+
+- [Utilizar GPT Image 2.5 do OpenAI para geração de imagens consistente](ideias/geracao-de-imagem-por-ia/utilizar-gpt-image-2-5-do-openai-para-geracao-de-imagens-consistente.md) · prioridade media
+
+## IA e Modelos de Linguagem
+
+- [Utilizar modelo de IA open source chinês gratuito para memória infinita em agentes de IA](ideias/ia-e-modelos-de-linguagem/utilizar-modelo-de-ia-open-source-chines-gratuito-para-memoria-infinita-em-agent.md) · prioridade alta
+
 ## Integração de Sistemas
 
 - [Integração com Mais de 500 Apps via Composio](ideias/integracao-de-sistemas/integracao-com-mais-de-500-apps-via-composio.md) · prioridade media · [GitHub](https://github.com/milind-soni/OpenMausBot)
@@ -105,6 +133,9 @@
 ## Inteligência Artificial
 
 - [Utilizar o modelo de voz Persona Plex 7B para conversas em tempo real](ideias/inteligencia-artificial/utilizar-o-modelo-de-voz-persona-plex-7b-para-conversas-em-tempo-real.md) · prioridade alta
+- [Criação de um agente de IA pessoal](ideias/inteligencia-artificial/criacao-de-um-agente-de-ia-pessoal.md) · prioridade alta
+- [Geração de imagens com ChatGPT Images 2.5 mais rápida e nítida](ideias/inteligencia-artificial/geracao-de-imagens-com-chatgpt-images-2-5-mais-rapida-e-nitida.md) · prioridade media · [GitHub](https://github.com/bestimageai/awesome-chatgpt-images-2-5-prompts)
+- [Utilizar o DeepSeek-V4.1-Flash para inferência rápida e eficiente](ideias/inteligencia-artificial/utilizar-o-deepseek-v4-1-flash-para-inferencia-rapida-e-eficiente.md) · prioridade media
 
 ## Inteligência Artificial / Otimização de Hardware
 
@@ -154,6 +185,14 @@
 
 - [Time de Robôs de IA com Canais Separados para Contexto](ideias/organizacao-e-produtividade/time-de-robos-de-ia-com-canais-separados-para-contexto.md) · prioridade media · [GitHub](https://github.com/milind-soni/OpenMausBot)
 
+## Organização/Compras
+
+- [Lista de materiais de escritório e escolares para compras](ideias/organizacao-compras/lista-de-materiais-de-escritorio-e-escolares-para-compras.md) · prioridade media
+
+## Orquestração de IA
+
+- [Usar GovBot para transformar qualquer modelo de IA em um bot de fluxo de trabalho local](ideias/orquestracao-de-ia/usar-govbot-para-transformar-qualquer-modelo-de-ia-em-um-bot-de-fluxo-de-trabalh.md) · prioridade media
+
 ## Privacidade de Dados
 
 - [Implementação Local First com Controle Total de Dados](ideias/privacidade-de-dados/implementacao-local-first-com-controle-total-de-dados.md) · prioridade alta · [GitHub](https://github.com/milind-soni/OpenMausBot)
@@ -166,6 +205,10 @@
 ## Produtividade com IA
 
 - [Revisão dupla de documentos gerados por IA](ideias/produtividade-com-ia/revisao-dupla-de-documentos-gerados-por-ia.md) · prioridade media
+
+## Produtividade em Desenvolvimento
+
+- [Integrar Memanto para memória permanente em agentes de codificação](ideias/produtividade-em-desenvolvimento/integrar-memanto-para-memoria-permanente-em-agentes-de-codificacao.md) · prioridade alta
 
 ## Pós-produção de Áudio
 
