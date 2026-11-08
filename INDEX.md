@@ -89,6 +89,10 @@
 
 - [Utilizar um repositório de IA com mais de 250 mil estrelas para Cloud Code](ideias/ferramentas-de-ia/utilizar-um-repositorio-de-ia-com-mais-de-250-mil-estrelas-para-cloud-code.md) · prioridade alta
 
+## Finanças/Trading com IA
+
+- [Utilizar as 11 skills do Claude para operações automatizadas de trading](ideias/financas-trading-com-ia/utilizar-as-11-skills-do-claude-para-operacoes-automatizadas-de-trading.md) · prioridade alta · [skill](skills/utilizar-as-11-skills-do-claude-para-operacoes-automati/SKILL.md) · [GitHub](https://github.com/Jakeschincariol/trader-skill)
+
 ## Integração de Sistemas
 
 - [Integração com Mais de 500 Apps via Composio](ideias/integracao-de-sistemas/integracao-com-mais-de-500-apps-via-composio.md) · prioridade media · [GitHub](https://github.com/milind-soni/OpenMausBot)
@@ -172,6 +176,10 @@
 ## SEO e Conteúdo
 
 - [SEO programático automatizado a partir de planilhas](ideias/seo-e-conteudo/seo-programatico-automatizado-a-partir-de-planilhas.md) · prioridade media
+
+## Trading Algorítmico
+
+- [Ferramenta de replay de sessões de trading para análise de odds](ideias/trading-algoritmico/ferramenta-de-replay-de-sessoes-de-trading-para-analise-de-odds.md) · prioridade alta
 
 ## Vendas/Prospecção
 
