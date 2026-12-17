@@ -344,6 +344,10 @@
 
 - [Aprender sobre o projeto vencedor do hackathon da Anthropic](ideias/educacao-em-ia/aprender-sobre-o-projeto-vencedor-do-hackathon-da-anthropic.md) · prioridade media
 
+## Emulação / Desenvolvimento móvel
+
+- [VPHONE-WINDOWS: Emulação de iOS no Windows via GPU](ideias/emulacao-desenvolvimento-movel/vphone-windows-emulacao-de-ios-no-windows-via-gpu.md) · prioridade alta · [GitHub](https://github.com/atomsprout/vphone-windows)
+
 ## Engenharia de Software
 
 - [Aplicar Matt Pocock Skills e ECC para tarefas de engenharia diária](ideias/engenharia-de-software/aplicar-matt-pocock-skills-e-ecc-para-tarefas-de-engenharia-diaria.md) · prioridade media · [skill](skills/aplicar-matt-pocock-skills-e-ecc-para-tarefas-de-engenh/SKILL.md)
