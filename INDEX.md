@@ -376,6 +376,10 @@
 
 - [Usar o Public APIs como catálogo central de APIs gratuitas](ideias/ferramenta-catalogo-de-apis/usar-o-public-apis-como-catalogo-central-de-apis-gratuitas.md) · prioridade alta · [GitHub](https://github.com/public-apis/public-apis)
 
+## Ferramentas de acesso remoto e produtividade
+
+- [OpenUnion: acesso remoto por janela de aplicativo individual (open source)](ideias/ferramentas-de-acesso-remoto-e-produtividade/openunion-acesso-remoto-por-janela-de-aplicativo-individual-open-source.md) · prioridade alta
+
 ## Ferramentas de Automação/IA
 
 - [Stack de análise de conteúdo com IA: yt-dlp, crawl4ai, FFMP+Whisper+OCR](ideias/ferramentas-de-automacao-ia/stack-de-analise-de-conteudo-com-ia-yt-dlp-crawl4ai-ffmp-whisper-ocr.md) · prioridade alta
