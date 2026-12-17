@@ -420,6 +420,10 @@
 
 - [Aproveitar o sistema de aprovação cena a cena com controle de custos](ideias/gestao-de-projeto-de-midia/aproveitar-o-sistema-de-aprovacao-cena-a-cena-com-controle-de-custos.md) · prioridade media
 
+## Gestão de projetos
+
+- [Auto-hospede gerenciador de tarefas open source com Docker e fluxo de sprints](ideias/gestao-de-projetos/auto-hospede-gerenciador-de-tarefas-open-source-com-docker-e-fluxo-de-sprints.md) · prioridade media
+
 ## Gestão de projetos / Ferramentas de produtividade / IA
 
 - [Tuff: plataforma open source de gestão de projetos com agentes de IA via MCP](ideias/gestao-de-projetos-ferramentas-de-produtividade-ia/tuff-plataforma-open-source-de-gestao-de-projetos-com-agentes-de-ia-via-mcp.md) · prioridade alta · [GitHub](https://github.com/usetuff/tuff)
