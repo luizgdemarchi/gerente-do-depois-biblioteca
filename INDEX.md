@@ -189,6 +189,10 @@
 
 - [Utilizar Blacklit UI para dashboards com gráficos prontos](ideias/dashboards-e-visualizacao-de-dados/utilizar-blacklit-ui-para-dashboards-com-graficos-prontos.md) · prioridade media
 
+## Decisão de uso / Finanças
+
+- [Avaliar custos e alternativas open source antes de pagar assinatura de agentes de IA](ideias/decisao-de-uso-financas/avaliar-custos-e-alternativas-open-source-antes-de-pagar-assinatura-de-agentes-d.md) · prioridade alta
+
 ## Desenvolvimento & Automação
 
 - [Gerador Automático de Cliente de API a partir de Websites](ideias/desenvolvimento-automacao/gerador-automatico-de-cliente-de-api-a-partir-de-websites.md) · prioridade media · [GitHub](https://github.com/kalil0321/reverse-api-engineer)
