@@ -372,6 +372,10 @@
 
 - [MillionSend: plataforma open-source de email transacional e campanhas compatível com Resend na AWS SES](ideias/ferramenta-de-email-infraestrutura/millionsend-plataforma-open-source-de-email-transacional-e-campanhas-compativel.md) · prioridade alta · [GitHub](https://github.com/MillionSend/millionsend)
 
+## Ferramenta de software / Marketing de IA
+
+- [Auditar menções de produtos em IAs com OpenAEO](ideias/ferramenta-de-software-marketing-de-ia/auditar-mencoes-de-produtos-em-ias-com-openaeo.md) · prioridade alta · [GitHub](https://github.com/wespreadjam/openaeo)
+
 ## Ferramenta para desenvolvedores
 
 - [Usar o repositório Public APIs no GitHub para acessar APIs públicas gratuitas](ideias/ferramenta-para-desenvolvedores/usar-o-repositorio-public-apis-no-github-para-acessar-apis-publicas-gratuitas.md) · prioridade alta · [GitHub](https://github.com/n0shake/Public-APIs)
