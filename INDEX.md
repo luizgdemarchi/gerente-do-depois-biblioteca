@@ -396,6 +396,10 @@
 
 - [OpenUnion: acesso remoto por janela de aplicativo individual (open source)](ideias/ferramentas-de-acesso-remoto-e-produtividade/openunion-acesso-remoto-por-janela-de-aplicativo-individual-open-source.md) · prioridade alta
 
+## Ferramentas de Automação e Integração de IA
+
+- [Agent Skills para Google Cloud - Repositório Oficial](ideias/ferramentas-de-automacao-e-integracao-de-ia/agent-skills-para-google-cloud-repositorio-oficial.md) · prioridade alta · [GitHub](https://github.com/google/skills)
+
 ## Ferramentas de Automação/IA
 
 - [Stack de análise de conteúdo com IA: yt-dlp, crawl4ai, FFMP+Whisper+OCR](ideias/ferramentas-de-automacao-ia/stack-de-analise-de-conteudo-com-ia-yt-dlp-crawl4ai-ffmp-whisper-ocr.md) · prioridade alta
