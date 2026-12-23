@@ -412,6 +412,10 @@
 
 - [Utilizar um repositório de IA com mais de 250 mil estrelas para Cloud Code](ideias/ferramentas-de-ia/utilizar-um-repositorio-de-ia-com-mais-de-250-mil-estrelas-para-cloud-code.md) · prioridade alta
 
+## Ferramentas de Marketing de Conteúdo
+
+- [Hat Tip LinkedIn OS - Sistema de Estratégia e Escrita para LinkedIn](ideias/ferramentas-de-marketing-de-conteudo/hat-tip-linkedin-os-sistema-de-estrategia-e-escrita-para-linkedin.md) · prioridade alta · [GitHub](https://github.com/christiandibratto25/hattip-linkedin-os)
+
 ## Ferramentas Específicas
 
 - [Suporte pré-configurado para softwares comuns](ideias/ferramentas-especificas/suporte-pre-configurado-para-softwares-comuns.md) · prioridade alta
