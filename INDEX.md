@@ -230,6 +230,10 @@
 - [Reescrever aplicativos lentos em Rust com verificação de comportamento](ideias/desenvolvimento-de-software/reescrever-aplicativos-lentos-em-rust-com-verificacao-de-comportamento-2072ae75.md) · prioridade alta · [GitHub](https://github.com/erkamyaman/rust-anything)
 - [Criação rápida de projetos com Agente de IA da Refine](ideias/desenvolvimento-de-software/criacao-rapida-de-projetos-com-agente-de-ia-da-refine.md) · prioridade alta
 
+## Desenvolvimento de software / Backend PHP
+
+- [Integrar biblioteca PHP para emissão de NFe e NFCe via SEFAZ](ideias/desenvolvimento-de-software-backend-php/integrar-biblioteca-php-para-emissao-de-nfe-e-nfce-via-sefaz.md) · prioridade alta
+
 ## Desenvolvimento de Software com IA
 
 - [Construção de aplicativos inteiros por IA com ChatDev](ideias/desenvolvimento-de-software-com-ia/construcao-de-aplicativos-inteiros-por-ia-com-chatdev.md) · prioridade alta · [GitHub](https://github.com/aliraza6095/OpenBMB-ChatDev)
