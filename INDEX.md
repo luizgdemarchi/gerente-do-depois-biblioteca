@@ -424,6 +424,10 @@
 
 - [Treg: catálogo unificado de APIs para agentes de IA com cobrança por chamada](ideias/ferramentas-para-agentes-de-ia-infraestrutura-de-apis/treg-catalogo-unificado-de-apis-para-agentes-de-ia-com-cobranca-por-chamada.md) · prioridade alta · [GitHub](https://github.com/superdesigndev/treg)
 
+## Ferramentas para desenvolvedores com IA
+
+- [Vibe Coding Toolkit: preparação de máquina e projetos com agentes de IA](ideias/ferramentas-para-desenvolvedores-com-ia/vibe-coding-toolkit-preparacao-de-maquina-e-projetos-com-agentes-de-ia.md) · prioridade alta · [GitHub](https://github.com/soumatheusgomes/vibe-coding-toolkit)
+
 ## Finanças e IA
 
 - [Implementar análise financeira diária com IA usando Daily Stock Analysis](ideias/financas-e-ia/implementar-analise-financeira-diaria-com-ia-usando-daily-stock-analysis.md) · prioridade alta · [GitHub](https://github.com/ZhuLinsen/daily_stock_analysis)
