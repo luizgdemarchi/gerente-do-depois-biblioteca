@@ -549,6 +549,10 @@
 
 - [Uso de linguagem natural para comandos de software](ideias/interacao-humano-maquina/uso-de-linguagem-natural-para-comandos-de-software.md) · prioridade alta · [skill](skills/uso-de-linguagem-natural-para-comandos-de-software/SKILL.md)
 
+## LegalTech / Inteligência Artificial Jurídica
+
+- [Skill open source para assistente jurídico trabalhista com LLMs](ideias/legaltech-inteligencia-artificial-juridica/skill-open-source-para-assistente-juridico-trabalhista-com-llms.md) · prioridade alta · [skill](skills/skill-open-source-para-assistente-juridico-trabalhista/SKILL.md)
+
 ## Logística e Transporte
 
 - [Utilizar Fleet Base como sistema de logística Open Source](ideias/logistica-e-transporte/utilizar-fleet-base-como-sistema-de-logistica-open-source.md) · prioridade alta
@@ -666,6 +670,10 @@
 ## Pesquisa e Análise
 
 - [Usar Agent Reach e Understand Anything para pesquisa aprofundada](ideias/pesquisa-e-analise/usar-agent-reach-e-understand-anything-para-pesquisa-aprofundada.md) · prioridade alta · [skill](skills/usar-agent-reach-e-understand-anything-para-pesquisa-ap/SKILL.md)
+
+## Pesquisa e estudos em criptografia
+
+- [Consultar o repositório crypto-notes da Anthropic para pesquisa em criptografia](ideias/pesquisa-e-estudos-em-criptografia/consultar-o-repositorio-crypto-notes-da-anthropic-para-pesquisa-em-criptografia.md) · prioridade alta
 
 ## Planejamento de implantação
 
