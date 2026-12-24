@@ -372,6 +372,10 @@
 
 - [Integrar IA nas entregas de serviços existentes e cobrar pelo resultado](ideias/estrategia-de-servico/integrar-ia-nas-entregas-de-servicos-existentes-e-cobrar-pelo-resultado.md) · prioridade alta · [skill](skills/integrar-ia-nas-entregas-de-servicos-existentes-e-cobra/SKILL.md)
 
+## Extração de dados e automação
+
+- [Usar o repositório Reverse API Engineer para transformar sites em APIs sem custo de API oficial](ideias/extracao-de-dados-e-automacao/usar-o-repositorio-reverse-api-engineer-para-transformar-sites-em-apis-sem-custo.md) · prioridade alta · [GitHub](https://github.com/kalil0321/reverse-api-engineer)
+
 ## Ferramenta de email / Infraestrutura
 
 - [MillionSend: plataforma open-source de email transacional e campanhas compatível com Resend na AWS SES](ideias/ferramenta-de-email-infraestrutura/millionsend-plataforma-open-source-de-email-transacional-e-campanhas-compativel.md) · prioridade alta · [GitHub](https://github.com/MillionSend/millionsend)
