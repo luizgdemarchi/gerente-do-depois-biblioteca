@@ -376,6 +376,10 @@
 
 - [MillionSend: plataforma open-source de email transacional e campanhas compatível com Resend na AWS SES](ideias/ferramenta-de-email-infraestrutura/millionsend-plataforma-open-source-de-email-transacional-e-campanhas-compativel.md) · prioridade alta · [GitHub](https://github.com/MillionSend/millionsend)
 
+## Ferramenta de marketing e crescimento
+
+- [Usar o skill /REA-growth para engenharia reversa de aquisição de usuários](ideias/ferramenta-de-marketing-e-crescimento/usar-o-skill-rea-growth-para-engenharia-reversa-de-aquisicao-de-usuarios.md) · prioridade alta
+
 ## Ferramenta de software / Marketing de IA
 
 - [Auditar menções de produtos em IAs com OpenAEO](ideias/ferramenta-de-software-marketing-de-ia/auditar-mencoes-de-produtos-em-ias-com-openaeo.md) · prioridade alta · [GitHub](https://github.com/wespreadjam/openaeo)
