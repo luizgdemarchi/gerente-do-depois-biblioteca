@@ -749,6 +749,10 @@
 
 - [Checklist de entrega pré-finalização](ideias/qualidade-de-software-trabalho/checklist-de-entrega-pre-finalizacao.md) · prioridade media
 
+## Repositório de aprendizado
+
+- [Acessar o repositório eugeneyan/applied-ml para estudos de caso reais de machine learning](ideias/repositorio-de-aprendizado/acessar-o-repositorio-eugeneyan-applied-ml-para-estudos-de-caso-reais-de-machine.md) · prioridade alta
+
 ## Segurança da Informação
 
 - [Aprimorar habilidades em Pentest e OASP com ferramentas de segurança](ideias/seguranca-da-informacao/aprimorar-habilidades-em-pentest-e-oasp-com-ferramentas-de-seguranca.md) · prioridade media · [skill](skills/aprimorar-habilidades-em-pentest-e-oasp-com-ferramentas/SKILL.md)
