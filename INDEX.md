@@ -721,6 +721,10 @@
 - [Revisão dupla de documentos gerados por IA](ideias/produtividade-com-ia/revisao-dupla-de-documentos-gerados-por-ia.md) · prioridade media
 - [Gerenciar memória de trabalho computacional com IA pessoal](ideias/produtividade-com-ia/gerenciar-memoria-de-trabalho-computacional-com-ia-pessoal.md) · prioridade media · [GitHub](https://github.com/simplexai-labs/linger)
 
+## Produtividade com IA aplicada a desenvolvimento de jogos
+
+- [Conjunto de skills de game dev com roteador para agentes de código (Godot, Unity, Unreal e mais)](ideias/produtividade-com-ia-aplicada-a-desenvolvimento-de-jogos/conjunto-de-skills-de-game-dev-com-roteador-para-agentes-de-codigo-godot-unity-u.md) · prioridade media · [GitHub](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)
+
 ## Produtividade em Desenvolvimento
 
 - [Integrar Memanto para memória permanente em agentes de codificação](ideias/produtividade-em-desenvolvimento/integrar-memanto-para-memoria-permanente-em-agentes-de-codificacao.md) · prioridade alta
