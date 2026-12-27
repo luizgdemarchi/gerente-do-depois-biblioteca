@@ -30,6 +30,10 @@
 
 - [Estudar as skills de engenharia do Matt Pocock (TypeScript) para aprimoramento técnico](ideias/aprendizado-tecnico/estudar-as-skills-de-engenharia-do-matt-pocock-typescript-para-aprimoramento-tec.md) · prioridade media
 
+## Arquitetura Colaborativa
+
+- [Comunidade compartilhando endpoints - Escala de conhecimento sem compartilhamento de credenciais](ideias/arquitetura-colaborativa/comunidade-compartilhando-endpoints-escala-de-conhecimento-sem-compartilhamento.md) · prioridade media
+
 ## Arquitetura de Agentes
 
 - [Implementar memória e contexto individual para cada agente IA](ideias/arquitetura-de-agentes/implementar-memoria-e-contexto-individual-para-cada-agente-ia.md) · prioridade media
@@ -499,6 +503,10 @@
 ## Infraestrutura/Setup
 
 - [Instalação e uso de binários pré-compilados para Rust Anything](ideias/infraestrutura-setup/instalacao-e-uso-de-binarios-pre-compilados-para-rust-anything.md) · prioridade media
+
+## Integração de Agentes de IA
+
+- [Integração direta com APIs de IA via HTTP puro](ideias/integracao-de-agentes-de-ia/integracao-direta-com-apis-de-ia-via-http-puro.md) · prioridade media
 
 ## Integração de API
 
