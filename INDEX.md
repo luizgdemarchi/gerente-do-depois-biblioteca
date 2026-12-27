@@ -84,6 +84,10 @@
 
 - [Implementar Gateway Open Source de WhatsApp no próprio servidor](ideias/automacao-de-mensageria/implementar-gateway-open-source-de-whatsapp-no-proprio-servidor.md) · prioridade alta
 
+## Automação de Web
+
+- [Detecção automática de requisições para geração de APIs](ideias/automacao-de-web/deteccao-automatica-de-requisicoes-para-geracao-de-apis.md) · prioridade media
+
 ## Automação e Coleta de Dados
 
 - [Criador de Formulários Customizado](ideias/automacao-e-coleta-de-dados/criador-de-formularios-customizado.md) · prioridade alta
