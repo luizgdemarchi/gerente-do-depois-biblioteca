@@ -424,6 +424,7 @@
 
 - [G-stack: Transformar cláusulas de código em uma equipe de engenharia agente](ideias/ferramentas-de-desenvolvimento/g-stack-transformar-clausulas-de-codigo-em-uma-equipe-de-engenharia-agente.md) · prioridade alta · [GitHub](https://github.com/PeterBetz68/Garrytan-Gstack)
 - [P-stack: Prevenção de código de baixa qualidade com validações automatizadas](ideias/ferramentas-de-desenvolvimento/p-stack-prevencao-de-codigo-de-baixa-qualidade-com-validacoes-automatizadas.md) · prioridade alta
+- [M-stack: Aplicação de hábitos de engenheiros 10x em projetos de IA](ideias/ferramentas-de-desenvolvimento/m-stack-aplicacao-de-habitos-de-engenheiros-10x-em-projetos-de-ia.md) · prioridade media · [GitHub](https://github.com/amazingloft999-droid/mattpocock-skills)
 
 ## Ferramentas de Diagramação
 
