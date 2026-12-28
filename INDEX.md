@@ -420,6 +420,11 @@
 
 - [Stack de análise de conteúdo com IA: yt-dlp, crawl4ai, FFMP+Whisper+OCR](ideias/ferramentas-de-automacao-ia/stack-de-analise-de-conteudo-com-ia-yt-dlp-crawl4ai-ffmp-whisper-ocr.md) · prioridade alta
 
+## Ferramentas de desenvolvimento
+
+- [G-stack: Transformar cláusulas de código em uma equipe de engenharia agente](ideias/ferramentas-de-desenvolvimento/g-stack-transformar-clausulas-de-codigo-em-uma-equipe-de-engenharia-agente.md) · prioridade alta · [GitHub](https://github.com/PeterBetz68/Garrytan-Gstack)
+- [P-stack: Prevenção de código de baixa qualidade com validações automatizadas](ideias/ferramentas-de-desenvolvimento/p-stack-prevencao-de-codigo-de-baixa-qualidade-com-validacoes-automatizadas.md) · prioridade alta
+
 ## Ferramentas de Diagramação
 
 - [Montar diagrama utilizando draw.io](ideias/ferramentas-de-diagramacao/montar-diagrama-utilizando-draw-io.md) · prioridade media · [skill](skills/montar-diagrama-utilizando-draw-io/SKILL.md)
