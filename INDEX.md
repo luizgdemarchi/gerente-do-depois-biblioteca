@@ -244,6 +244,11 @@
 
 - [Integrar biblioteca PHP para emissão de NFe e NFCe via SEFAZ](ideias/desenvolvimento-de-software-backend-php/integrar-biblioteca-php-para-emissao-de-nfe-e-nfce-via-sefaz.md) · prioridade alta
 
+## desenvolvimento de software / IA
+
+- [Usar skills pequenas e componíveis em vez de frameworks que 'tomam o processo'](ideias/desenvolvimento-de-software-ia/usar-skills-pequenas-e-componiveis-em-vez-de-frameworks-que-tomam-o-processo.md) · prioridade media · [skill](skills/usar-skills-pequenas-e-componiveis-em-vez-de-frameworks/SKILL.md)
+- [Independência de modelo: skill que funciona com qualquer modelo](ideias/desenvolvimento-de-software-ia/independencia-de-modelo-skill-que-funciona-com-qualquer-modelo.md) · prioridade media · [skill](skills/independencia-de-modelo-skill-que-funciona-com-qualquer/SKILL.md)
+
 ## Desenvolvimento de Software com IA
 
 - [Construção de aplicativos inteiros por IA com ChatDev](ideias/desenvolvimento-de-software-com-ia/construcao-de-aplicativos-inteiros-por-ia-com-chatdev.md) · prioridade alta · [GitHub](https://github.com/aliraza6095/OpenBMB-ChatDev)
@@ -482,6 +487,10 @@
 
 - [Utilizar GPT Image 2.5 do OpenAI para geração de imagens consistente](ideias/geracao-de-imagem-por-ia/utilizar-gpt-image-2-5-do-openai-para-geracao-de-imagens-consistente.md) · prioridade media
 
+## Gestão de issues
+
+- [Triagem de issues (triage)](ideias/gestao-de-issues/triagem-de-issues-triage.md) · prioridade media · [skill](skills/triagem-de-issues-triage/SKILL.md)
+
 ## Gestão de Produto
 
 - [Converter críticas em especificações e tarefas](ideias/gestao-de-produto/converter-criticas-em-especificacoes-e-tarefas.md) · prioridade media
@@ -505,6 +514,10 @@
 ## Gestão de Projetos/Open Source
 
 - [Analisar métricas de contribuição em repositórios do GitHub](ideias/gestao-de-projetos-open-source/analisar-metricas-de-contribuicao-em-repositorios-do-github.md) · prioridade media
+
+## IA / base de conhecimento
+
+- [LLM Wiki: wiki persistente em markdown mantida por LLM em vez de RAG](ideias/ia-base-de-conhecimento/llm-wiki-wiki-persistente-em-markdown-mantida-por-llm-em-vez-de-rag.md) · prioridade media · [GitHub](https://github.com/nashsu/llm_wiki)
 
 ## IA e Automação
 
@@ -798,6 +811,10 @@
 ## Pós-produção de Áudio
 
 - [Usar Earshot para criar efeitos sonoros do zero em código](ideias/pos-producao-de-audio/usar-earshot-para-criar-efeitos-sonoros-do-zero-em-codigo.md) · prioridade media
+
+## Qualidade de código
+
+- [Princípio de qualidade: go deep first](ideias/qualidade-de-codigo/principio-de-qualidade-go-deep-first.md) · prioridade media
 
 ## Qualidade de Software/Trabalho
 
