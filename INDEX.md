@@ -237,6 +237,8 @@
 - [Reescrever aplicativos lentos em Rust com verificação de comportamento](ideias/desenvolvimento-de-software/reescrever-aplicativos-lentos-em-rust-com-verificacao-de-comportamento.md) · prioridade alta · [GitHub](https://github.com/erkamyaman/rust-anything)
 - [Reescrever aplicativos lentos em Rust com verificação de comportamento](ideias/desenvolvimento-de-software/reescrever-aplicativos-lentos-em-rust-com-verificacao-de-comportamento-2072ae75.md) · prioridade alta · [GitHub](https://github.com/erkamyaman/rust-anything)
 - [Criação rápida de projetos com Agente de IA da Refine](ideias/desenvolvimento-de-software/criacao-rapida-de-projetos-com-agente-de-ia-da-refine.md) · prioridade alta
+- [Foco em profundidade sobre velocidade para escrever código de qualidade](ideias/desenvolvimento-de-software/foco-em-profundidade-sobre-velocidade-para-escrever-codigo-de-qualidade.md) · prioridade media
+- [Critica construtiva ao uso excessivo de IA na escrita de código](ideias/desenvolvimento-de-software/critica-construtiva-ao-uso-excessivo-de-ia-na-escrita-de-codigo.md) · prioridade media
 
 ## Desenvolvimento de software / Backend PHP
 
@@ -347,6 +349,10 @@
 
 - [Usar Kiri como alternativa leve ao Docker Desktop](ideias/devops-virtualizacao/usar-kiri-como-alternativa-leve-ao-docker-desktop.md) · prioridade alta · [GitHub](https://github.com/libracoder/kiri)
 
+## Documentação e domínio
+
+- [Grill-with-docs: sessão de interrogatório que gera documentação](ideias/documentacao-e-dominio/grill-with-docs-sessao-de-interrogatorio-que-gera-documentacao.md) · prioridade media · [skill](skills/grill-with-docs-sessao-de-interrogatorio-que-gera-docum/SKILL.md)
+
 ## Edição de Vídeo Automatizada
 
 - [Automatizar a inserção de efeitos sonoros no frame exato usando Skill Sound Effects](ideias/edicao-de-video-automatizada/automatizar-a-insercao-de-efeitos-sonoros-no-frame-exato-usando-skill-sound-effe.md) · prioridade alta
@@ -383,6 +389,11 @@
 ## Extração de dados e automação
 
 - [Usar o repositório Reverse API Engineer para transformar sites em APIs sem custo de API oficial](ideias/extracao-de-dados-e-automacao/usar-o-repositorio-reverse-api-engineer-para-transformar-sites-em-apis-sem-custo.md) · prioridade alta · [GitHub](https://github.com/kalil0321/reverse-api-engineer)
+
+## Ferramenta de desenvolvimento
+
+- [Adotar o gstack para revisão e QA de código gerado por agentes de IA](ideias/ferramenta-de-desenvolvimento/adotar-o-gstack-para-revisao-e-qa-de-codigo-gerado-por-agentes-de-ia.md) · prioridade alta
+- [Usar gstack para revisão de PR, QA e release automatizada via slash commands](ideias/ferramenta-de-desenvolvimento/usar-gstack-para-revisao-de-pr-qa-e-release-automatizada-via-slash-commands.md) · prioridade alta
 
 ## Ferramenta de email / Infraestrutura
 
@@ -425,10 +436,15 @@
 - [G-stack: Transformar cláusulas de código em uma equipe de engenharia agente](ideias/ferramentas-de-desenvolvimento/g-stack-transformar-clausulas-de-codigo-em-uma-equipe-de-engenharia-agente.md) · prioridade alta · [GitHub](https://github.com/PeterBetz68/Garrytan-Gstack)
 - [P-stack: Prevenção de código de baixa qualidade com validações automatizadas](ideias/ferramentas-de-desenvolvimento/p-stack-prevencao-de-codigo-de-baixa-qualidade-com-validacoes-automatizadas.md) · prioridade alta
 - [M-stack: Aplicação de hábitos de engenheiros 10x em projetos de IA](ideias/ferramentas-de-desenvolvimento/m-stack-aplicacao-de-habitos-de-engenheiros-10x-em-projetos-de-ia.md) · prioridade media · [GitHub](https://github.com/amazingloft999-droid/mattpocock-skills)
+- [A-stack: Framework de wiki persistente para manutenção de contexto em projetos de IA](ideias/ferramentas-de-desenvolvimento/a-stack-framework-de-wiki-persistente-para-manutencao-de-contexto-em-projetos-de.md) · prioridade alta
 
 ## Ferramentas de Diagramação
 
 - [Montar diagrama utilizando draw.io](ideias/ferramentas-de-diagramacao/montar-diagrama-utilizando-draw-io.md) · prioridade media · [skill](skills/montar-diagrama-utilizando-draw-io/SKILL.md)
+
+## Ferramentas de engenharia
+
+- [Repo de skills de engenharia mattpocock/skills](ideias/ferramentas-de-engenharia/repo-de-skills-de-engenharia-mattpocock-skills.md) · prioridade alta · [skill](skills/repo-de-skills-de-engenharia-mattpocock-skills/SKILL.md)
 
 ## Ferramentas de IA
 
