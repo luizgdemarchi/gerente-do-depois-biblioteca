@@ -60,6 +60,10 @@
 - [Automação de aplicativos sem integração direta com Cloud usando CLINFIN/Claude Code](ideias/automacao-com-ia/automacao-de-aplicativos-sem-integracao-direta-com-cloud-usando-clinfin-claude-c.md) · prioridade alta · [GitHub](https://github.com/HKUDS/CLI-Anything)
 - [Automatizar tarefas diárias com bots especializados em IA](ideias/automacao-com-ia/automatizar-tarefas-diarias-com-bots-especializados-em-ia.md) · prioridade alta
 
+## Automação de atendimento
+
+- [Mensagens pré-definidas com protocolo de atendimento](ideias/automacao-de-atendimento/mensagens-pre-definidas-com-protocolo-de-atendimento.md) · prioridade media
+
 ## Automação de Desenvolvimento
 
 - [Transformar um assistente de IA em uma equipe de desenvolvimento especializada](ideias/automacao-de-desenvolvimento/transformar-um-assistente-de-ia-em-uma-equipe-de-desenvolvimento-especializada.md) · prioridade alta
@@ -79,6 +83,10 @@
 ## Automação de IA/Web
 
 - [Utilizar PinchTab como servidor HTTP para controle de navegador por agentes de IA](ideias/automacao-de-ia-web/utilizar-pinchtab-como-servidor-http-para-controle-de-navegador-por-agentes-de-i.md) · prioridade alta · [GitHub](https://github.com/pinchtab/pinchtab)
+
+## Automação de marketing e vendas
+
+- [Fusão de dados de navegação com conversão WhatsApp via CRM](ideias/automacao-de-marketing-e-vendas/fusao-de-dados-de-navegacao-com-conversao-whatsapp-via-crm.md) · prioridade media
 
 ## Automação de Mensageria
 
@@ -556,6 +564,10 @@
 - [Integração com Mais de 500 Apps via Composio](ideias/integracao-de-sistemas/integracao-com-mais-de-500-apps-via-composio.md) · prioridade media · [GitHub](https://github.com/milind-soni/OpenMausBot)
 - [Configurar integração de bots com ferramentas de produtividade](ideias/integracao-de-sistemas/configurar-integracao-de-bots-com-ferramentas-de-produtividade.md) · prioridade alta
 
+## Integração de sistemas
+
+- [Correlacionamento de código de rastreamento via OCR ou busca no banco](ideias/integracao-de-sistemas/correlacionamento-de-codigo-de-rastreamento-via-ocr-ou-busca-no-banco.md) · prioridade media
+
 ## Inteligência Artificial
 
 - [Utilizar o modelo de voz Persona Plex 7B para conversas em tempo real](ideias/inteligencia-artificial/utilizar-o-modelo-de-voz-persona-plex-7b-para-conversas-em-tempo-real.md) · prioridade alta
@@ -635,6 +647,10 @@
 ## Marketing Digital/SEO
 
 - [Universal SEO Skill para Claude Code](ideias/marketing-digital-seo/universal-seo-skill-para-claude-code.md) · prioridade alta · [skill](skills/universal-seo-skill-para-claude-code/SKILL.md) · [GitHub](https://github.com/AgriciDaniel/claude-seo)
+
+## marketing/atribuição
+
+- [Acompanhar origem do anúncio até a conversão no WhatsApp](ideias/marketing-atribuicao/acompanhar-origem-do-anuncio-ate-a-conversao-no-whatsapp.md) · prioridade media
 
 ## Marketing/Comunicação
 
